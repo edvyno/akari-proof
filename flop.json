@@ -1,21 +1,25 @@
 {
- "generated_at": "2026-12-28T06:45:09.215Z",
+ "generated_at": "2026-12-28T07:02:10.132Z",
  "network": {
   "chain": "FLOP Devnet",
   "spec_version": 1014057,
-  "head_block": 7436406
+  "head_block": 7437426
  },
  "scanned": {
-  "from": 7435395,
-  "to": 7436406,
-  "blocks": 1012,
-  "new_events": 1033
+  "from": 7436407,
+  "to": 7437426,
+  "blocks": 1020,
+  "new_events": 1032
  },
  "events_24h": {
-  "total": 86305,
+  "total": 86308,
   "by_type": {
-   "flopSubsidy.SubsidyPaid": 84347,
+   "flopSubsidy.SubsidyPaid": 84350,
    "paidStorage.EpochTariffSet": 702,
+   "computeChannel.Settled": 20,
+   "computeChannel.AuditFeeEarmarked": 20,
+   "computeChannel.ValidatorFeeAccrued": 20,
+   "computeChannel.ToplocEvidenceSubmitted": 20,
    "computeChannel.SessionEvidenceRegistered": 63,
    "daRegistry.BlobRegistered": 63,
    "computeChannel.EscrowToppedUp": 21,
@@ -25,10 +29,6 @@
    "computeChannel.AssuranceClassPinned": 26,
    "computeChannel.ChannelFeeProfilePinned": 26,
    "modelRegistry.MarketStateUpdated": 240,
-   "computeChannel.Settled": 20,
-   "computeChannel.AuditFeeEarmarked": 20,
-   "computeChannel.ValidatorFeeAccrued": 20,
-   "computeChannel.ToplocEvidenceSubmitted": 20,
    "workVesting.EpochRolledOver": 1,
    "hwCalibration.BenchmarkCapRenewed": 17,
    "syntheticTasks.GhostTaskCompleted": 160,
@@ -42,168 +42,105 @@
    "computeChannel.OfferOpenFailed": 1
   }
  },
- "subsidy_events_in_window": 1012,
+ "subsidy_events_in_window": 1020,
  "recent_events": [
   {
-   "block": 7436400,
+   "block": 7437360,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61970,\"{\\\"epoch\\\":61970,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61969,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61978,\"{\\\"epoch\\\":61978,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61977,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7436280,
+   "block": 7437240,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61969,\"{\\\"epoch\\\":61969,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61968,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61977,\"{\\\"epoch\\\":61977,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61976,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7436255,
-   "section": "computeChannel",
-   "method": "SessionEvidenceRegistered",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"{\\\"transcript\\\":null}\",\"0x5dbd515d1d9dc0777673161619ea7570d13641c5697636c426660c6a7e1ab50c\",742]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436255,
-   "section": "daRegistry",
-   "method": "BlobRegistered",
-   "args": "[\"0x5dbd515d1d9dc0777673161619ea7570d13641c5697636c426660c6a7e1ab50c\",\"5H4ULLZwTB1SXvyC4XLhq1rkjzwg1nmijDzzBwb519mNWmNx\",\"Ephemeral\",742,0,6,8645855]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436160,
+   "block": 7437120,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61968,\"{\\\"epoch\\\":61968,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61967,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61976,\"{\\\"epoch\\\":61976,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61975,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7436058,
-   "section": "computeChannel",
-   "method": "SessionEvidenceRegistered",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"{\\\"activation\\\":1}\",\"0x7471311e1252d181596b3dc31053b52982180dc0b711498d2fa51ce155de5332\",133]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436058,
-   "section": "daRegistry",
-   "method": "BlobRegistered",
-   "args": "[\"0x7471311e1252d181596b3dc31053b52982180dc0b711498d2fa51ce155de5332\",\"5H4ULLZwTB1SXvyC4XLhq1rkjzwg1nmijDzzBwb519mNWmNx\",\"Ephemeral\",133,0,6,8645658]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436052,
-   "section": "computeChannel",
-   "method": "EscrowToppedUp",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"0x0000000000000000016345785d8a0000\",\"0x00000000000000000163a06b6e044000\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436050,
-   "section": "computeChannel",
-   "method": "SessionEvidenceRegistered",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"{\\\"activation\\\":0}\",\"0xeb9f316829d2cf90db2f86e8a00e2aa4a9f296a407f3e09e753163fa896088c5\",133]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436050,
-   "section": "daRegistry",
-   "method": "BlobRegistered",
-   "args": "[\"0xeb9f316829d2cf90db2f86e8a00e2aa4a9f296a407f3e09e753163fa896088c5\",\"5H4ULLZwTB1SXvyC4XLhq1rkjzwg1nmijDzzBwb519mNWmNx\",\"Ephemeral\",133,0,6,8645650]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436043,
-   "section": "computeChannel",
-   "method": "OfferAccepted",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"5H4ULLZwTB1SXvyC4XLhq1rkjzwg1nmijDzzBwb519mNWmNx\",\"0xfb239ff89d9fcf7e\",7436423]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436043,
-   "section": "computeChannel",
-   "method": "CalibrationSnapshotted",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"5H4ULLZwTB1SXvyC4XLhq1rkjzwg1nmijDzzBwb519mNWmNx\",24021,\"Soft\",12,25000]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436043,
-   "section": "computeChannel",
-   "method": "ChannelOpened",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"5FhUe9h2AsFwXE6EGAFzo2DxQG5wFNJq6X75ryM51tescYms\",\"5H4ULLZwTB1SXvyC4XLhq1rkjzwg1nmijDzzBwb519mNWmNx\",100000000000000,\"0x1a52c1abe781db051e70ae357f72bb70161ca0c092df0b618f22a9292ba63306\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436043,
-   "section": "computeChannel",
-   "method": "AssuranceClassPinned",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"TeeToploc\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436043,
-   "section": "computeChannel",
-   "method": "ChannelFeeProfilePinned",
-   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",1]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
-  },
-  {
-   "block": 7436040,
+   "block": 7437000,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61967,\"{\\\"epoch\\\":61967,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61966,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61975,\"{\\\"epoch\\\":61975,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61974,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7435920,
+   "block": 7436880,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61966,\"{\\\"epoch\\\":61966,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61965,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61974,\"{\\\"epoch\\\":61974,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61973,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7435800,
+   "block": 7436760,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61965,\"{\\\"epoch\\\":61965,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61964,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61973,\"{\\\"epoch\\\":61973,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61972,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7435680,
+   "block": 7436640,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61964,\"{\\\"epoch\\\":61964,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61963,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61972,\"{\\\"epoch\\\":61972,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61971,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7435560,
-   "section": "paidStorage",
-   "method": "EpochTariffSet",
-   "args": "[61963,\"{\\\"epoch\\\":61963,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61962,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "block": 7436622,
+   "section": "computeChannel",
+   "method": "Settled",
+   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"0x0000000000000000012e485b50b6d000\",0,80,true]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   },
   {
-   "block": 7435440,
+   "block": 7436622,
+   "section": "computeChannel",
+   "method": "AuditFeeEarmarked",
+   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",1001000000000000]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
+  },
+  {
+   "block": 7436622,
+   "section": "computeChannel",
+   "method": "ValidatorFeeAccrued",
+   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"5EYCAe5givRj4J2LCBnZV53aisbMcviXBWiWV2kCMrLbGkVw\",\"5EYCAe5giumXmKtUnwoAVToPXqSpB1CvoaUw9iXSQb4bbeR3\",\"0x00000000000000000031c9a8a3e1e000\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
+  },
+  {
+   "block": 7436616,
+   "section": "computeChannel",
+   "method": "ToplocEvidenceSubmitted",
+   "args": "[\"0x6a6f8bbab6dc3d0688717651bf558cbe36e7b285f5d9aad71f85bf5a0ee4b6a0\",\"5H4ULLZwTB1SXvyC4XLhq1rkjzwg1nmijDzzBwb519mNWmNx\",\"0xc1d51e53b97ee55a315fda083dc016dc8996dfeeda5bcd1939a4d1c1edaec373\",1]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
+  },
+  {
+   "block": 7436520,
    "section": "paidStorage",
    "method": "EpochTariffSet",
-   "args": "[61962,\"{\\\"epoch\\\":61962,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61961,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
-   "seen_at": "2026-12-28T06:44:42.771Z"
+   "args": "[61971,\"{\\\"epoch\\\":61971,\\\"rates\\\":{\\\"rentNum\\\":1,\\\"setupFee\\\":0,\\\"retrievalNum\\\":1,\\\"requestFee\\\":1},\\\"rentDen\\\":1000,\\\"retrievalDen\\\":1000,\\\"previousEpoch\\\":61970,\\\"stepBound\\\":null,\\\"profileRevision\\\":1,\\\"declarerCount\\\":0,\\\"declaredBytes\\\":0,\\\"freeBytes\\\":0,\\\"tripwireCounter\\\":0,\\\"source\\\":\\\"CarriedForward\\\"}\"]",
+   "seen_at": "2026-12-28T07:01:43.019Z"
   }
  ],
  "tokens": {
-  "total_issuance_mflop": 4532178185.601727,
+  "total_issuance_mflop": 4532194505.601727,
   "active_grants": 0,
   "grants_created": 0,
   "frozen_mflop": 0
  },
  "compute": {
   "settled_turns_tracked": 23,
-  "total_miner_paid_mflop": 35992.998657,
+  "total_miner_paid_mflop": 35993.083742,
   "total_escrow_reserved_mflop": 51535.484128,
   "total_burned_mflop": 0,
-  "active_reservations": 726,
+  "active_reservations": 725,
   "open_channels": 63063,
   "paid_storage_bytes": 196608,
   "live_service_lanes": 0
